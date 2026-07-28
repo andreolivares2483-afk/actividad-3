@@ -1,0 +1,11 @@
+def calificacion():
+
+    parciales = float(input("Ingrese la calificación de los parciales: "))
+    proyecto = float(input("Ingrese la calificación del proyecto: "))
+    examen= float(input("Ingrese la calificación del examen: "))
+
+    calificacion_final = (parciales * 0.4) + (proyecto * 0.3) + (examen * 0.3)
+
+    print(f"Su calificación final es: {calificacion_final:.2f}")
+if __name__ == "__main__":
+    calificacion()
